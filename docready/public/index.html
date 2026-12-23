@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DocReady</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>DocReady</h1>
+    <p>See what an office actually asked for, before you stand in its queue.</p>
+  </header>
+  <main>
+    <section>
+      <h2>Find a visit</h2>
+      <input id="search" type="search" placeholder="Try passport, licence or a place" aria-label="Search">
+      <div id="results" aria-live="polite"></div>
+    </section>
+    <section>
+      <h2>Report your visit</h2>
+      <form id="form">
+        <label>What did you go for? <input name="service" required maxlength="80"></label>
+        <label>Which office? <input name="office" required maxlength="100"></label>
+        <label>Documents they asked for, separated by commas <textarea name="documents" required maxlength="400"></textarea></label>
+        <label>Total minutes spent <input name="minutes" type="number" min="1" max="1440" required></label>
+        <label class="check"><input name="done" type="checkbox"> My work was finished in this visit</label>
+        <label>Tip for the next person (optional) <input name="tip" maxlength="250"></label>
+        <button>Share report</button>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "docready",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=24" },
+  "dependencies": { "express": "^4.21.2" }
+}

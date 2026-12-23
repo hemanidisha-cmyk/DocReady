@@ -1,0 +1,15 @@
+:root { --ink:#17233c; --paper:#eef1f6; --card:#fff; --stamp:#4b2e83; --ok:#146c43; --no:#a8321f; }
+* { box-sizing: border-box; }
+body { margin:0; font:16px/1.5 system-ui, sans-serif; background:var(--paper); color:var(--ink); }
+header { background:var(--stamp); color:#fff; padding:2rem max(1rem, calc(50% - 480px)); }
+h1 { margin:0; font:700 2.4rem Georgia, serif; }
+main { max-width:992px; margin:auto; padding:1rem; display:grid; gap:2rem; grid-template-columns:1.3fr 1fr; align-items:start; }
+input, textarea, button { font:inherit; width:100%; padding:.6rem; border:1px solid #9aa5bb; border-radius:4px; }
+label { display:block; margin-bottom:.8rem; }
+.check input { width:auto; }
+button { background:var(--stamp); color:#fff; border:0; cursor:pointer; }
+article { background:var(--card); border:1px solid #d3d9e6; padding:1rem; margin-top:1rem; overflow-wrap:anywhere; }
+article h3 { margin:0; }
+.stamp { float:right; border:3px double; padding:0 .5rem; transform:rotate(-4deg); font-weight:700; color:var(--no); }
+.stamp.yes { color:var(--ok); }
+@media (max-width:700px) { main { grid-template-columns:1fr; } }
