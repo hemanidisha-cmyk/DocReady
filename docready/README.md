@@ -15,3 +15,4 @@ Browser (public/) -> fetch -> Express API (server.js) -> SQLite file
 
 ## Deploy on Ubuntu EC2
     sudo bash setup.sh
+Practising Git.
